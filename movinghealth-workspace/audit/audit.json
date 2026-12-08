@@ -1,0 +1,1979 @@
+[
+ {
+  "repo": "coreyhaines31/marketingskills",
+  "skill": "marketing-plan",
+  "path": "<clones>/coreyhaines31_marketingskills/skills/marketing-plan",
+  "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
+  "name": "marketing-plan",
+  "fm_ok": true,
+  "nfiles": 16,
+  "scripts": [],
+  "skill_lines": 309,
+  "hits": {
+   "credentials": [
+    "references/ops-stack-mapping.md"
+   ],
+   "install": [
+    "references/funding-stage-unlocks.md",
+    "references/ops-stack-mapping.md"
+   ]
+  }
+ },
+ {
+  "repo": "coreyhaines31/marketingskills",
+  "skill": "product-marketing",
+  "path": "<clones>/coreyhaines31_marketingskills/skills/product-marketing",
+  "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
+  "name": "product-marketing",
+  "fm_ok": true,
+  "nfiles": 3,
+  "scripts": [],
+  "skill_lines": 320,
+  "hits": {}
+ },
+ {
+  "repo": "coreyhaines31/marketingskills",
+  "skill": "marketing-psychology",
+  "path": "<clones>/coreyhaines31_marketingskills/skills/marketing-psychology",
+  "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
+  "name": "marketing-psychology",
+  "fm_ok": true,
+  "nfiles": 2,
+  "scripts": [],
+  "skill_lines": 455,
+  "hits": {}
+ },
+ {
+  "repo": "coreyhaines31/marketingskills",
+  "skill": "customer-research",
+  "path": "<clones>/coreyhaines31_marketingskills/skills/customer-research",
+  "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
+  "name": "customer-research",
+  "fm_ok": true,
+  "nfiles": 4,
+  "scripts": [],
+  "skill_lines": 308,
+  "hits": {}
+ },
+ {
+  "repo": "coreyhaines31/marketingskills",
+  "skill": "competitor-profiling",
+  "path": "<clones>/coreyhaines31_marketingskills/skills/competitor-profiling",
+  "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
+  "name": "competitor-profiling",
+  "fm_ok": true,
+  "nfiles": 4,
+  "scripts": [],
+  "skill_lines": 442,
+  "hits": {}
+ },
+ {
+  "repo": "coreyhaines31/marketingskills",
+  "skill": "marketing-ideas",
+  "path": "<clones>/coreyhaines31_marketingskills/skills/marketing-ideas",
+  "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
+  "name": "marketing-ideas",
+  "fm_ok": true,
+  "nfiles": 4,
+  "scripts": [],
+  "skill_lines": 172,
+  "hits": {}
+ },
+ {
+  "repo": "coreyhaines31/marketingskills",
+  "skill": "marketing-council",
+  "path": "<clones>/coreyhaines31_marketingskills/skills/marketing-council",
+  "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
+  "name": "marketing-council",
+  "fm_ok": true,
+  "nfiles": 15,
+  "scripts": [],
+  "skill_lines": 161,
+  "hits": {}
+ },
+ {
+  "repo": "coreyhaines31/marketingskills",
+  "skill": "community-marketing",
+  "path": "<clones>/coreyhaines31_marketingskills/skills/community-marketing",
+  "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
+  "name": "community-marketing",
+  "fm_ok": true,
+  "nfiles": 3,
+  "scripts": [],
+  "skill_lines": 175,
+  "hits": {}
+ },
+ {
+  "repo": "coreyhaines31/marketingskills",
+  "skill": "onboarding",
+  "path": "<clones>/coreyhaines31_marketingskills/skills/onboarding",
+  "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
+  "name": "onboarding",
+  "fm_ok": true,
+  "nfiles": 5,
+  "scripts": [],
+  "skill_lines": 273,
+  "hits": {}
+ },
+ {
+  "repo": "coreyhaines31/marketingskills",
+  "skill": "churn-prevention",
+  "path": "<clones>/coreyhaines31_marketingskills/skills/churn-prevention",
+  "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
+  "name": "churn-prevention",
+  "fm_ok": true,
+  "nfiles": 4,
+  "scripts": [],
+  "skill_lines": 434,
+  "hits": {}
+ },
+ {
+  "repo": "coreyhaines31/marketingskills",
+  "skill": "referrals",
+  "path": "<clones>/coreyhaines31_marketingskills/skills/referrals",
+  "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
+  "name": "referrals",
+  "fm_ok": true,
+  "nfiles": 9,
+  "scripts": [],
+  "skill_lines": 283,
+  "hits": {}
+ },
+ {
+  "repo": "coreyhaines31/marketingskills",
+  "skill": "marketing-loops",
+  "path": "<clones>/coreyhaines31_marketingskills/skills/marketing-loops",
+  "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
+  "name": "marketing-loops",
+  "fm_ok": true,
+  "nfiles": 9,
+  "scripts": [],
+  "skill_lines": 116,
+  "hits": {}
+ },
+ {
+  "repo": "coreyhaines31/marketingskills",
+  "skill": "events",
+  "path": "<clones>/coreyhaines31_marketingskills/skills/events",
+  "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
+  "name": "events",
+  "fm_ok": true,
+  "nfiles": 6,
+  "scripts": [],
+  "skill_lines": 137,
+  "hits": {}
+ },
+ {
+  "repo": "coreyhaines31/marketingskills",
+  "skill": "launch",
+  "path": "<clones>/coreyhaines31_marketingskills/skills/launch",
+  "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
+  "name": "launch",
+  "fm_ok": true,
+  "nfiles": 5,
+  "scripts": [],
+  "skill_lines": 387,
+  "hits": {}
+ },
+ {
+  "repo": "coreyhaines31/marketingskills",
+  "skill": "co-marketing",
+  "path": "<clones>/coreyhaines31_marketingskills/skills/co-marketing",
+  "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
+  "name": "co-marketing",
+  "fm_ok": true,
+  "nfiles": 3,
+  "scripts": [],
+  "skill_lines": 310,
+  "hits": {}
+ },
+ {
+  "repo": "coreyhaines31/marketingskills",
+  "skill": "public-relations",
+  "path": "<clones>/coreyhaines31_marketingskills/skills/public-relations",
+  "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
+  "name": "public-relations",
+  "fm_ok": true,
+  "nfiles": 11,
+  "scripts": [],
+  "skill_lines": 162,
+  "hits": {
+   "network": [
+    "references/newsjacking.md"
+   ],
+   "install": [
+    "references/newsjacking.md"
+   ]
+  }
+ },
+ {
+  "repo": "coreyhaines31/marketingskills",
+  "skill": "offers",
+  "path": "<clones>/coreyhaines31_marketingskills/skills/offers",
+  "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
+  "name": "offers",
+  "fm_ok": true,
+  "nfiles": 10,
+  "scripts": [],
+  "skill_lines": 155,
+  "hits": {}
+ },
+ {
+  "repo": "coreyhaines31/marketingskills",
+  "skill": "pricing",
+  "path": "<clones>/coreyhaines31_marketingskills/skills/pricing",
+  "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
+  "name": "pricing",
+  "fm_ok": true,
+  "nfiles": 6,
+  "scripts": [],
+  "skill_lines": 297,
+  "hits": {}
+ },
+ {
+  "repo": "coreyhaines31/marketingskills",
+  "skill": "sales-enablement",
+  "path": "<clones>/coreyhaines31_marketingskills/skills/sales-enablement",
+  "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
+  "name": "sales-enablement",
+  "fm_ok": true,
+  "nfiles": 8,
+  "scripts": [],
+  "skill_lines": 434,
+  "hits": {}
+ },
+ {
+  "repo": "coreyhaines31/marketingskills",
+  "skill": "lead-magnets",
+  "path": "<clones>/coreyhaines31_marketingskills/skills/lead-magnets",
+  "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
+  "name": "lead-magnets",
+  "fm_ok": true,
+  "nfiles": 7,
+  "scripts": [],
+  "skill_lines": 311,
+  "hits": {}
+ },
+ {
+  "repo": "coreyhaines31/marketingskills",
+  "skill": "revops",
+  "path": "<clones>/coreyhaines31_marketingskills/skills/revops",
+  "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
+  "name": "revops",
+  "fm_ok": true,
+  "nfiles": 7,
+  "scripts": [],
+  "skill_lines": 359,
+  "hits": {}
+ },
+ {
+  "repo": "coreyhaines31/marketingskills",
+  "skill": "emails",
+  "path": "<clones>/coreyhaines31_marketingskills/skills/emails",
+  "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
+  "name": "emails",
+  "fm_ok": true,
+  "nfiles": 6,
+  "scripts": [],
+  "skill_lines": 352,
+  "hits": {}
+ },
+ {
+  "repo": "coreyhaines31/marketingskills",
+  "skill": "copywriting",
+  "path": "<clones>/coreyhaines31_marketingskills/skills/copywriting",
+  "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
+  "name": "copywriting",
+  "fm_ok": true,
+  "nfiles": 5,
+  "scripts": [],
+  "skill_lines": 343,
+  "hits": {}
+ },
+ {
+  "repo": "coreyhaines31/marketingskills",
+  "skill": "copy-editing",
+  "path": "<clones>/coreyhaines31_marketingskills/skills/copy-editing",
+  "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
+  "name": "copy-editing",
+  "fm_ok": true,
+  "nfiles": 5,
+  "scripts": [],
+  "skill_lines": 491,
+  "hits": {}
+ },
+ {
+  "repo": "coreyhaines31/marketingskills",
+  "skill": "content-strategy",
+  "path": "<clones>/coreyhaines31_marketingskills/skills/content-strategy",
+  "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
+  "name": "content-strategy",
+  "fm_ok": true,
+  "nfiles": 4,
+  "scripts": [],
+  "skill_lines": 444,
+  "hits": {}
+ },
+ {
+  "repo": "coreyhaines31/marketingskills",
+  "skill": "ad-creative",
+  "path": "<clones>/coreyhaines31_marketingskills/skills/ad-creative",
+  "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
+  "name": "ad-creative",
+  "fm_ok": true,
+  "nfiles": 14,
+  "scripts": [],
+  "skill_lines": 474,
+  "hits": {
+   "network": [
+    "references/generative-tools.md"
+   ],
+   "credentials": [
+    "references/generative-tools.md"
+   ],
+   "install": [
+    "references/generative-tools.md"
+   ]
+  }
+ },
+ {
+  "repo": "coreyhaines31/marketingskills",
+  "skill": "social",
+  "path": "<clones>/coreyhaines31_marketingskills/skills/social",
+  "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
+  "name": "social",
+  "fm_ok": true,
+  "nfiles": 13,
+  "scripts": [],
+  "skill_lines": 479,
+  "hits": {
+   "network": [
+    "SKILL.md",
+    "references/listening-sources-template.md",
+    "references/listening.md"
+   ],
+   "install": [
+    "references/listening.md"
+   ]
+  }
+ },
+ {
+  "repo": "coreyhaines31/marketingskills",
+  "skill": "video",
+  "path": "<clones>/coreyhaines31_marketingskills/skills/video",
+  "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
+  "name": "video",
+  "fm_ok": true,
+  "nfiles": 6,
+  "scripts": [],
+  "skill_lines": 364,
+  "hits": {
+   "credentials": [
+    "evals/evals.json",
+    "references/product-demo-recording.md"
+   ],
+   "install": [
+    "SKILL.md",
+    "references/product-demo-recording.md"
+   ]
+  }
+ },
+ {
+  "repo": "coreyhaines31/marketingskills",
+  "skill": "analytics",
+  "path": "<clones>/coreyhaines31_marketingskills/skills/analytics",
+  "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
+  "name": "analytics",
+  "fm_ok": true,
+  "nfiles": 5,
+  "scripts": [],
+  "skill_lines": 393,
+  "hits": {}
+ },
+ {
+  "repo": "coreyhaines31/marketingskills",
+  "skill": "attribution",
+  "path": "<clones>/coreyhaines31_marketingskills/skills/attribution",
+  "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
+  "name": "attribution",
+  "fm_ok": true,
+  "nfiles": 7,
+  "scripts": [],
+  "skill_lines": 229,
+  "hits": {
+   "network": [
+    "references/first-party-tracking.md"
+   ],
+   "credentials": [
+    "references/first-party-tracking.md"
+   ]
+  }
+ },
+ {
+  "repo": "coreyhaines31/marketingskills",
+  "skill": "conversion-tracking",
+  "path": "<clones>/coreyhaines31_marketingskills/skills/conversion-tracking",
+  "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
+  "name": "conversion-tracking",
+  "fm_ok": true,
+  "nfiles": 75,
+  "scripts": [
+   "assets/snippets/thank-you-page.js",
+   "assets/snippets/wix-scheduling.js",
+   "assets/snippets/phone-click.js",
+   "assets/snippets/webflow-forms.js",
+   "assets/snippets/squarespace-forms.js",
+   "assets/snippets/calendly.js",
+   "assets/snippets/ws-form.js",
+   "assets/snippets/elementor-forms.js",
+   "assets/snippets/ninja-forms.js",
+   "assets/snippets/acuity-scheduling.js",
+   "assets/snippets/divi-forms.js",
+   "assets/snippets/tally.js",
+   "assets/snippets/forminator.js",
+   "assets/snippets/contact-form-7.js",
+   "assets/snippets/formidable-forms.js",
+   "assets/snippets/gravity-forms.js",
+   "assets/snippets/generic-ajax-form.js",
+   "assets/snippets/cal-com.js",
+   "assets/snippets/wpforms.js",
+   "assets/snippets/wix-forms.js",
+   "assets/snippets/typeform.js",
+   "assets/snippets/jotform.js",
+   "assets/snippets/fluent-forms.js",
+   "assets/snippets/file-download.js",
+   "assets/snippets/hubspot-forms.js",
+   "assets/snippets/framer-forms.js",
+   "scripts/check_recipes.py",
+   "scripts/build_recipe.py"
+  ],
+  "skill_lines": 168,
+  "hits": {
+   "network": [
+    "references/audit-playbook.md",
+    "references/conversion-moments.md",
+    "references/discrepancies.md",
+    "references/google-ads.md"
+   ],
+   "credentials": [
+    "assets/gtm-recipes/README.md",
+    "scripts/build_recipe.py"
+   ],
+   "exec": [
+    "assets/gtm-recipes/detect/detect-calendly.json",
+    "assets/gtm-recipes/detect/detect-gravity-forms.json",
+    "assets/gtm-recipes/detect/detect-jotform.json",
+    "assets/gtm-recipes/detect/detect-typeform.json",
+    "assets/gtm-recipes/detect/detect-wpforms.json",
+    "assets/snippets/calendly.js",
+    "assets/snippets/gravity-forms.js",
+    "assets/snippets/jotform.js",
+    "assets/snippets/typeform.js",
+    "assets/snippets/wpforms.js"
+   ],
+   "obfuscation": [
+    "scripts/build_recipe.py"
+   ],
+   "autopublish": [
+    "references/conversion-moments.md",
+    "references/meta.md",
+    "references/other-platforms.md",
+    "references/server-side.md"
+   ]
+  }
+ },
+ {
+  "repo": "coreyhaines31/marketingskills",
+  "skill": "ab-testing",
+  "path": "<clones>/coreyhaines31_marketingskills/skills/ab-testing",
+  "commit": "b985a4d730746020a35e0cc5b40b41ce09b296d4",
+  "name": "ab-testing",
+  "fm_ok": true,
+  "nfiles": 4,
+  "scripts": [],
+  "skill_lines": 361,
+  "hits": {}
+ },
+ {
+  "repo": "social-media-skills/skills",
+  "skill": "brand-profile",
+  "path": "<clones>/social-media-skills_skills/skills/brand-profile",
+  "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+  "name": "brand-profile",
+  "fm_ok": true,
+  "nfiles": 7,
+  "scripts": [],
+  "skill_lines": 180,
+  "hits": {}
+ },
+ {
+  "repo": "social-media-skills/skills",
+  "skill": "voice-builder",
+  "path": "<clones>/social-media-skills_skills/skills/voice-builder",
+  "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+  "name": "voice-builder",
+  "fm_ok": true,
+  "nfiles": 7,
+  "scripts": [],
+  "skill_lines": 142,
+  "hits": {}
+ },
+ {
+  "repo": "social-media-skills/skills",
+  "skill": "audience-research",
+  "path": "<clones>/social-media-skills_skills/skills/audience-research",
+  "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+  "name": "audience-research",
+  "fm_ok": true,
+  "nfiles": 6,
+  "scripts": [],
+  "skill_lines": 138,
+  "hits": {}
+ },
+ {
+  "repo": "social-media-skills/skills",
+  "skill": "social-strategy",
+  "path": "<clones>/social-media-skills_skills/skills/social-strategy",
+  "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+  "name": "social-strategy",
+  "fm_ok": true,
+  "nfiles": 6,
+  "scripts": [],
+  "skill_lines": 136,
+  "hits": {}
+ },
+ {
+  "repo": "social-media-skills/skills",
+  "skill": "content-calendar",
+  "path": "<clones>/social-media-skills_skills/skills/content-calendar",
+  "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+  "name": "content-calendar",
+  "fm_ok": true,
+  "nfiles": 6,
+  "scripts": [],
+  "skill_lines": 120,
+  "hits": {}
+ },
+ {
+  "repo": "social-media-skills/skills",
+  "skill": "content-pillars",
+  "path": "<clones>/social-media-skills_skills/skills/content-pillars",
+  "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+  "name": "content-pillars",
+  "fm_ok": true,
+  "nfiles": 6,
+  "scripts": [],
+  "skill_lines": 139,
+  "hits": {}
+ },
+ {
+  "repo": "social-media-skills/skills",
+  "skill": "hook-writer",
+  "path": "<clones>/social-media-skills_skills/skills/hook-writer",
+  "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+  "name": "hook-writer",
+  "fm_ok": true,
+  "nfiles": 6,
+  "scripts": [],
+  "skill_lines": 134,
+  "hits": {}
+ },
+ {
+  "repo": "social-media-skills/skills",
+  "skill": "caption-writer",
+  "path": "<clones>/social-media-skills_skills/skills/caption-writer",
+  "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+  "name": "caption-writer",
+  "fm_ok": true,
+  "nfiles": 7,
+  "scripts": [],
+  "skill_lines": 129,
+  "hits": {}
+ },
+ {
+  "repo": "social-media-skills/skills",
+  "skill": "short-form-video-script",
+  "path": "<clones>/social-media-skills_skills/skills/short-form-video-script",
+  "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+  "name": "short-form-video-script",
+  "fm_ok": true,
+  "nfiles": 6,
+  "scripts": [],
+  "skill_lines": 97,
+  "hits": {
+   "autopublish": [
+    "references/scope-and-connections.md",
+    "references/the-watch-framework.md"
+   ]
+  }
+ },
+ {
+  "repo": "social-media-skills/skills",
+  "skill": "reels-script",
+  "path": "<clones>/social-media-skills_skills/skills/reels-script",
+  "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+  "name": "reels-script",
+  "fm_ok": true,
+  "nfiles": 7,
+  "scripts": [],
+  "skill_lines": 139,
+  "hits": {
+   "autopublish": [
+    "SKILL.md",
+    "evals/evals.json",
+    "references/examples.md",
+    "references/formats-and-audio.md",
+    "references/hooks-and-retention.md",
+    "references/reels-mechanics.md",
+    "references/veo-prompt-pack.md"
+   ]
+  }
+ },
+ {
+  "repo": "social-media-skills/skills",
+  "skill": "carousel-writer",
+  "path": "<clones>/social-media-skills_skills/skills/carousel-writer",
+  "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+  "name": "carousel-writer",
+  "fm_ok": true,
+  "nfiles": 7,
+  "scripts": [],
+  "skill_lines": 126,
+  "hits": {}
+ },
+ {
+  "repo": "social-media-skills/skills",
+  "skill": "story-writer",
+  "path": "<clones>/social-media-skills_skills/skills/story-writer",
+  "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+  "name": "story-writer",
+  "fm_ok": true,
+  "nfiles": 6,
+  "scripts": [],
+  "skill_lines": 78,
+  "hits": {
+   "autopublish": [
+    "evals/evals.json"
+   ]
+  }
+ },
+ {
+  "repo": "social-media-skills/skills",
+  "skill": "storytelling-and-narrative",
+  "path": "<clones>/social-media-skills_skills/skills/storytelling-and-narrative",
+  "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+  "name": "storytelling-and-narrative",
+  "fm_ok": true,
+  "nfiles": 6,
+  "scripts": [],
+  "skill_lines": 97,
+  "hits": {}
+ },
+ {
+  "repo": "social-media-skills/skills",
+  "skill": "educational-content-and-how-to",
+  "path": "<clones>/social-media-skills_skills/skills/educational-content-and-how-to",
+  "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+  "name": "educational-content-and-how-to",
+  "fm_ok": true,
+  "nfiles": 6,
+  "scripts": [],
+  "skill_lines": 103,
+  "hits": {
+   "autopublish": [
+    "evals/evals.json"
+   ]
+  }
+ },
+ {
+  "repo": "social-media-skills/skills",
+  "skill": "linkedin-post-writer",
+  "path": "<clones>/social-media-skills_skills/skills/linkedin-post-writer",
+  "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+  "name": "linkedin-post-writer",
+  "fm_ok": true,
+  "nfiles": 6,
+  "scripts": [],
+  "skill_lines": 132,
+  "hits": {
+   "autopublish": [
+    "references/linkedin-mechanics.md"
+   ]
+  }
+ },
+ {
+  "repo": "social-media-skills/skills",
+  "skill": "linkedin-growth",
+  "path": "<clones>/social-media-skills_skills/skills/linkedin-growth",
+  "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+  "name": "linkedin-growth",
+  "fm_ok": true,
+  "nfiles": 6,
+  "scripts": [],
+  "skill_lines": 102,
+  "hits": {
+   "autopublish": [
+    "references/linkedin-2026-reality.md"
+   ]
+  }
+ },
+ {
+  "repo": "social-media-skills/skills",
+  "skill": "instagram-seo",
+  "path": "<clones>/social-media-skills_skills/skills/instagram-seo",
+  "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+  "name": "instagram-seo",
+  "fm_ok": true,
+  "nfiles": 6,
+  "scripts": [],
+  "skill_lines": 101,
+  "hits": {
+   "autopublish": [
+    "evals/evals.json",
+    "references/keyword-research-and-surfaces.md"
+   ]
+  }
+ },
+ {
+  "repo": "social-media-skills/skills",
+  "skill": "instagram-growth",
+  "path": "<clones>/social-media-skills_skills/skills/instagram-growth",
+  "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+  "name": "instagram-growth",
+  "fm_ok": true,
+  "nfiles": 6,
+  "scripts": [],
+  "skill_lines": 128,
+  "hits": {
+   "autopublish": [
+    "SKILL.md"
+   ]
+  }
+ },
+ {
+  "repo": "social-media-skills/skills",
+  "skill": "social-proof-and-testimonials",
+  "path": "<clones>/social-media-skills_skills/skills/social-proof-and-testimonials",
+  "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+  "name": "social-proof-and-testimonials",
+  "fm_ok": true,
+  "nfiles": 6,
+  "scripts": [],
+  "skill_lines": 97,
+  "hits": {}
+ },
+ {
+  "repo": "social-media-skills/skills",
+  "skill": "community-management",
+  "path": "<clones>/social-media-skills_skills/skills/community-management",
+  "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+  "name": "community-management",
+  "fm_ok": true,
+  "nfiles": 6,
+  "scripts": [],
+  "skill_lines": 113,
+  "hits": {}
+ },
+ {
+  "repo": "social-media-skills/skills",
+  "skill": "analytics-and-reporting",
+  "path": "<clones>/social-media-skills_skills/skills/analytics-and-reporting",
+  "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+  "name": "analytics-and-reporting",
+  "fm_ok": true,
+  "nfiles": 6,
+  "scripts": [],
+  "skill_lines": 90,
+  "hits": {}
+ },
+ {
+  "repo": "social-media-skills/skills",
+  "skill": "profile-optimization",
+  "path": "<clones>/social-media-skills_skills/skills/profile-optimization",
+  "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+  "name": "profile-optimization",
+  "fm_ok": true,
+  "nfiles": 6,
+  "scripts": [],
+  "skill_lines": 119,
+  "hits": {}
+ },
+ {
+  "repo": "social-media-skills/skills",
+  "skill": "content-recycling",
+  "path": "<clones>/social-media-skills_skills/skills/content-recycling",
+  "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+  "name": "content-recycling",
+  "fm_ok": true,
+  "nfiles": 6,
+  "scripts": [],
+  "skill_lines": 83,
+  "hits": {}
+ },
+ {
+  "repo": "social-media-skills/skills",
+  "skill": "behind-the-scenes-and-founder",
+  "path": "<clones>/social-media-skills_skills/skills/behind-the-scenes-and-founder",
+  "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+  "name": "behind-the-scenes-and-founder",
+  "fm_ok": true,
+  "nfiles": 6,
+  "scripts": [],
+  "skill_lines": 109,
+  "hits": {}
+ },
+ {
+  "repo": "social-media-skills/skills",
+  "skill": "podcast-and-audiograms",
+  "path": "<clones>/social-media-skills_skills/skills/podcast-and-audiograms",
+  "commit": "f28cef2b7067ec64e79c9d85421c022c06659e03",
+  "name": "podcast-and-audiograms",
+  "fm_ok": true,
+  "nfiles": 6,
+  "scripts": [],
+  "skill_lines": 99,
+  "hits": {}
+ },
+ {
+  "repo": "social-media-skills/instagram-reel-to-script",
+  "skill": "instagram-reel-to-script",
+  "path": "<clones>/social-media-skills_instagram-reel-to-script",
+  "commit": "c03319059e76a250f15115a46796a83dee5f9255",
+  "name": "instagram-reel-to-script",
+  "fm_ok": true,
+  "nfiles": 12,
+  "scripts": [
+   "scripts/video-eyes.py"
+  ],
+  "skill_lines": 197,
+  "hits": {
+   "credentials": [
+    "references/woopsocial.md"
+   ],
+   "exec": [
+    "scripts/video-eyes.py"
+   ],
+   "destructive": [
+    "scripts/video-eyes.py"
+   ],
+   "autopublish": [
+    "SKILL.md",
+    "evals/evals.json",
+    "references/reel-remake-2026-reality.md",
+    "references/remake-framework.md",
+    "references/remake-recipes.md",
+    "references/writing-and-publishing.md"
+   ],
+   "install": [
+    "README.md",
+    "references/capability-levels.md",
+    "scripts/video-eyes.py"
+   ]
+  }
+ },
+ {
+  "repo": "social-media-skills/video-to-shorts-skill",
+  "skill": "video-to-shorts-skill",
+  "path": "<clones>/social-media-skills_video-to-shorts-skill/skills/video-to-shorts-skill",
+  "commit": "2e20fb008b584f3927798f36f580401d75318600",
+  "name": "video-to-shorts-skill",
+  "fm_ok": true,
+  "nfiles": 19,
+  "scripts": [
+   "scripts/transcribe.py",
+   "scripts/make_shorts.py",
+   "scripts/check_setup.py",
+   "scripts/upload_parts.py"
+  ],
+  "skill_lines": 187,
+  "hits": {
+   "network": [
+    "scripts/make_shorts.py",
+    "scripts/transcribe.py",
+    "scripts/upload_parts.py"
+   ],
+   "credentials": [
+    "SKILL.md",
+    "references/woopsocial.md",
+    "scripts/check_setup.py",
+    "scripts/transcribe.py"
+   ],
+   "exec": [
+    "scripts/check_setup.py",
+    "scripts/make_shorts.py",
+    "scripts/transcribe.py",
+    "scripts/upload_parts.py"
+   ],
+   "destructive": [
+    "scripts/make_shorts.py"
+   ],
+   "autopublish": [
+    "references/woopsocial.md"
+   ],
+   "install": [
+    "SKILL.md",
+    "scripts/check_setup.py",
+    "scripts/make_shorts.py",
+    "scripts/transcribe.py"
+   ]
+  }
+ },
+ {
+  "repo": "zstvns/design-skills",
+  "skill": "creative-direction",
+  "path": "<clones>/zstvns_design-skills/skills/creative-direction",
+  "commit": "d612aa928d7e254da4b5970f4a33040d2e3640c6",
+  "name": "creative-direction",
+  "fm_ok": true,
+  "nfiles": 11,
+  "scripts": [],
+  "skill_lines": 124,
+  "hits": {}
+ },
+ {
+  "repo": "zstvns/design-skills",
+  "skill": "design-principles",
+  "path": "<clones>/zstvns_design-skills/skills/design-principles",
+  "commit": "d612aa928d7e254da4b5970f4a33040d2e3640c6",
+  "name": "design-principles",
+  "fm_ok": true,
+  "nfiles": 4,
+  "scripts": [],
+  "skill_lines": 216,
+  "hits": {}
+ },
+ {
+  "repo": "zstvns/design-skills",
+  "skill": "brand",
+  "path": "<clones>/zstvns_design-skills/skills/brand",
+  "commit": "d612aa928d7e254da4b5970f4a33040d2e3640c6",
+  "name": "brand",
+  "fm_ok": true,
+  "nfiles": 5,
+  "scripts": [],
+  "skill_lines": 204,
+  "hits": {
+   "credentials": [
+    "SKILL.md",
+    "references/brand-doc-template.md"
+   ]
+  }
+ },
+ {
+  "repo": "zstvns/design-skills",
+  "skill": "brand-strategy",
+  "path": "<clones>/zstvns_design-skills/skills/brand-strategy",
+  "commit": "d612aa928d7e254da4b5970f4a33040d2e3640c6",
+  "name": "brand-strategy",
+  "fm_ok": true,
+  "nfiles": 5,
+  "scripts": [],
+  "skill_lines": 235,
+  "hits": {}
+ },
+ {
+  "repo": "zstvns/design-skills",
+  "skill": "art-direction",
+  "path": "<clones>/zstvns_design-skills/skills/art-direction",
+  "commit": "d612aa928d7e254da4b5970f4a33040d2e3640c6",
+  "name": "art-direction",
+  "fm_ok": true,
+  "nfiles": 9,
+  "scripts": [],
+  "skill_lines": 156,
+  "hits": {}
+ },
+ {
+  "repo": "zstvns/design-skills",
+  "skill": "design-system",
+  "path": "<clones>/zstvns_design-skills/skills/design-system",
+  "commit": "d612aa928d7e254da4b5970f4a33040d2e3640c6",
+  "name": "design-system",
+  "fm_ok": true,
+  "nfiles": 8,
+  "scripts": [
+   "scripts/check-foundations.py"
+  ],
+  "skill_lines": 81,
+  "hits": {}
+ },
+ {
+  "repo": "zstvns/design-skills",
+  "skill": "motion-design",
+  "path": "<clones>/zstvns_design-skills/skills/motion-design",
+  "commit": "d612aa928d7e254da4b5970f4a33040d2e3640c6",
+  "name": "motion-design",
+  "fm_ok": true,
+  "nfiles": 6,
+  "scripts": [],
+  "skill_lines": 181,
+  "hits": {}
+ },
+ {
+  "repo": "zstvns/design-skills",
+  "skill": "product-film",
+  "path": "<clones>/zstvns_design-skills/skills/product-film",
+  "commit": "d612aa928d7e254da4b5970f4a33040d2e3640c6",
+  "name": "product-film",
+  "fm_ok": true,
+  "nfiles": 6,
+  "scripts": [],
+  "skill_lines": 107,
+  "hits": {
+   "exec": [
+    "references/render-and-verify.md"
+   ]
+  }
+ },
+ {
+  "repo": "zstvns/design-skills",
+  "skill": "collateral-design",
+  "path": "<clones>/zstvns_design-skills/skills/collateral-design",
+  "commit": "d612aa928d7e254da4b5970f4a33040d2e3640c6",
+  "name": "collateral-design",
+  "fm_ok": true,
+  "nfiles": 11,
+  "scripts": [],
+  "skill_lines": 250,
+  "hits": {
+   "network": [
+    "references/tooling.md"
+   ]
+  }
+ },
+ {
+  "repo": "anthropics/skills",
+  "skill": "skill-creator",
+  "path": "<clones>/anthropics_skills/skills/skill-creator",
+  "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+  "name": "skill-creator",
+  "fm_ok": true,
+  "nfiles": 18,
+  "scripts": [
+   "scripts/run_loop.py",
+   "scripts/improve_description.py",
+   "scripts/__init__.py",
+   "scripts/package_skill.py",
+   "scripts/aggregate_benchmark.py",
+   "scripts/run_eval.py",
+   "scripts/generate_report.py",
+   "scripts/quick_validate.py",
+   "scripts/utils.py",
+   "eval-viewer/generate_review.py"
+  ],
+  "skill_lines": 485,
+  "hits": {
+   "network": [
+    "eval-viewer/viewer.html"
+   ],
+   "credentials": [
+    "scripts/improve_description.py"
+   ],
+   "exec": [
+    "SKILL.md",
+    "eval-viewer/generate_review.py",
+    "scripts/improve_description.py",
+    "scripts/run_eval.py",
+    "scripts/run_loop.py"
+   ],
+   "destructive": [
+    "scripts/run_eval.py"
+   ],
+   "obfuscation": [
+    "eval-viewer/viewer.html"
+   ],
+   "injection": [
+    "SKILL.md"
+   ]
+  }
+ },
+ {
+  "repo": "anthropics/skills",
+  "skill": "canvas-design",
+  "path": "<clones>/anthropics_skills/skills/canvas-design",
+  "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+  "name": "canvas-design",
+  "fm_ok": true,
+  "nfiles": 83,
+  "scripts": [],
+  "skill_lines": 129,
+  "hits": {}
+ },
+ {
+  "repo": "anthropics/skills",
+  "skill": "doc-coauthoring",
+  "path": "<clones>/anthropics_skills/skills/doc-coauthoring",
+  "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+  "name": "doc-coauthoring",
+  "fm_ok": true,
+  "nfiles": 1,
+  "scripts": [],
+  "skill_lines": 375,
+  "hits": {}
+ },
+ {
+  "repo": "anthropics/skills",
+  "skill": "internal-comms",
+  "path": "<clones>/anthropics_skills/skills/internal-comms",
+  "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+  "name": "internal-comms",
+  "fm_ok": true,
+  "nfiles": 6,
+  "scripts": [],
+  "skill_lines": 32,
+  "hits": {}
+ },
+ {
+  "repo": "anthropics/skills",
+  "skill": "pdf",
+  "path": "<clones>/anthropics_skills/skills/pdf",
+  "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+  "name": "pdf",
+  "fm_ok": true,
+  "nfiles": 12,
+  "scripts": [
+   "scripts/check_fillable_fields.py",
+   "scripts/fill_fillable_fields.py",
+   "scripts/create_validation_image.py",
+   "scripts/fill_pdf_form_with_annotations.py",
+   "scripts/check_bounding_boxes.py",
+   "scripts/convert_pdf_to_images.py",
+   "scripts/extract_form_structure.py",
+   "scripts/extract_form_field_info.py"
+  ],
+  "skill_lines": 314,
+  "hits": {
+   "install": [
+    "SKILL.md"
+   ]
+  }
+ },
+ {
+  "repo": "anthropics/skills",
+  "skill": "docx",
+  "path": "<clones>/anthropics_skills/skills/docx",
+  "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+  "name": "docx",
+  "fm_ok": true,
+  "nfiles": 61,
+  "scripts": [
+   "scripts/accept_changes.py",
+   "scripts/__init__.py",
+   "scripts/merge_runs.py",
+   "scripts/comment.py",
+   "scripts/office/soffice.py",
+   "scripts/office/validate.py",
+   "scripts/office/helpers/pptx_slide.py",
+   "scripts/office/helpers/pptx_theme.py",
+   "scripts/office/helpers/__init__.py",
+   "scripts/office/helpers/pptx_chart.py",
+   "scripts/office/validators/pptx.py",
+   "scripts/office/validators/docx.py",
+   "scripts/office/validators/redlining.py",
+   "scripts/office/validators/base.py",
+   "scripts/office/validators/__init__.py"
+  ],
+  "skill_lines": 92,
+  "hits": {
+   "network": [
+    "scripts/office/helpers/__init__.py",
+    "scripts/office/soffice.py"
+   ],
+   "exec": [
+    "scripts/accept_changes.py",
+    "scripts/office/soffice.py"
+   ],
+   "destructive": [
+    "scripts/office/helpers/__init__.py",
+    "scripts/office/soffice.py"
+   ],
+   "obfuscation": [
+    "scripts/office/soffice.py"
+   ],
+   "install": [
+    "SKILL.md"
+   ]
+  }
+ },
+ {
+  "repo": "anthropics/skills",
+  "skill": "pptx",
+  "path": "<clones>/anthropics_skills/skills/pptx",
+  "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+  "name": "pptx",
+  "fm_ok": true,
+  "nfiles": 58,
+  "scripts": [
+   "scripts/__init__.py",
+   "scripts/slide_text.py",
+   "scripts/apply_theme.js",
+   "scripts/clean.py",
+   "scripts/thumbnail.py",
+   "scripts/add_slide.py",
+   "scripts/office/soffice.py",
+   "scripts/office/validate.py",
+   "scripts/office/helpers/pptx_slide.py",
+   "scripts/office/helpers/pptx_theme.py",
+   "scripts/office/helpers/__init__.py",
+   "scripts/office/helpers/pptx_chart.py",
+   "scripts/office/validators/pptx.py",
+   "scripts/office/validators/docx.py",
+   "scripts/office/validators/redlining.py",
+   "scripts/office/validators/base.py",
+   "scripts/office/validators/__init__.py"
+  ],
+  "skill_lines": 271,
+  "hits": {
+   "network": [
+    "scripts/office/helpers/__init__.py",
+    "scripts/office/soffice.py"
+   ],
+   "exec": [
+    "scripts/office/soffice.py",
+    "scripts/thumbnail.py"
+   ],
+   "destructive": [
+    "scripts/clean.py",
+    "scripts/office/helpers/__init__.py",
+    "scripts/office/soffice.py"
+   ],
+   "obfuscation": [
+    "scripts/apply_theme.js",
+    "scripts/office/soffice.py"
+   ],
+   "install": [
+    "SKILL.md"
+   ]
+  }
+ },
+ {
+  "repo": "anthropics/skills",
+  "skill": "xlsx",
+  "path": "<clones>/anthropics_skills/skills/xlsx",
+  "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+  "name": "xlsx",
+  "fm_ok": true,
+  "nfiles": 53,
+  "scripts": [
+   "scripts/recalc.py",
+   "scripts/office/soffice.py",
+   "scripts/office/validate.py",
+   "scripts/office/helpers/pptx_slide.py",
+   "scripts/office/helpers/pptx_theme.py",
+   "scripts/office/helpers/__init__.py",
+   "scripts/office/helpers/pptx_chart.py",
+   "scripts/office/validators/pptx.py",
+   "scripts/office/validators/docx.py",
+   "scripts/office/validators/redlining.py",
+   "scripts/office/validators/base.py",
+   "scripts/office/validators/__init__.py"
+  ],
+  "skill_lines": 104,
+  "hits": {
+   "network": [
+    "scripts/office/helpers/__init__.py",
+    "scripts/office/soffice.py"
+   ],
+   "exec": [
+    "scripts/office/soffice.py",
+    "scripts/recalc.py"
+   ],
+   "destructive": [
+    "scripts/office/helpers/__init__.py",
+    "scripts/office/soffice.py",
+    "scripts/recalc.py"
+   ],
+   "obfuscation": [
+    "scripts/office/soffice.py",
+    "scripts/recalc.py"
+   ],
+   "install": [
+    "SKILL.md"
+   ]
+  }
+ },
+ {
+  "repo": "remotion-dev/skills",
+  "skill": "remotion-best-practices",
+  "path": "<clones>/remotion-dev_skills/skills/remotion-best-practices",
+  "commit": "95b307d6c8b2de01548b5c8f8a1e396c18c83bbd",
+  "name": "remotion-best-practices",
+  "fm_ok": true,
+  "nfiles": 129,
+  "scripts": [
+   "remotion-markup/remotion-maps/techniques/maptiler/assets/MapTilerVectorElement.ts",
+   "remotion-markup/remotion-maps/techniques/cesium/assets/flight-path.ts",
+   "remotion-markup/remotion-maps/techniques/cesium/scripts/prep-cesium-path.mjs",
+   "remotion-maps/techniques/maptiler/assets/MapTilerVectorElement.ts",
+   "remotion-maps/techniques/cesium/assets/flight-path.ts",
+   "remotion-maps/techniques/cesium/scripts/prep-cesium-path.mjs"
+  ],
+  "skill_lines": 125,
+  "hits": {
+   "network": [
+    "remotion-captions/import-srt-captions.md",
+    "remotion-markup/calculate-metadata.md",
+    "remotion-markup/lottie.md"
+   ],
+   "credentials": [
+    "remotion-create/REFERENCE.md",
+    "remotion-maps/techniques/cesium/TECHNIQUE.md",
+    "remotion-maps/techniques/cesium/assets/CesiumFlythrough.tsx",
+    "remotion-maps/techniques/cesium/references/3d-data-sources.md",
+    "remotion-maps/techniques/cesium/references/3d-flyover-architecture.md",
+    "remotion-maps/techniques/mapbox/TECHNIQUE.md",
+    "remotion-maps/techniques/maptiler/TECHNIQUE.md",
+    "remotion-maps/techniques/maptiler/assets/MapTilerVectorElement.ts",
+    "remotion-maps/techniques/maptiler/references/map-data-sources.md",
+    "remotion-markup/remotion-maps/techniques/cesium/TECHNIQUE.md",
+    "remotion-markup/remotion-maps/techniques/cesium/assets/CesiumFlythrough.tsx",
+    "remotion-markup/remotion-maps/techniques/cesium/references/3d-data-sources.md",
+    "remotion-markup/remotion-maps/techniques/cesium/references/3d-flyover-architecture.md",
+    "remotion-markup/remotion-maps/techniques/mapbox/TECHNIQUE.md",
+    "remotion-markup/remotion-maps/techniques/maptiler/TECHNIQUE.md",
+    "remotion-markup/remotion-maps/techniques/maptiler/assets/MapTilerVectorElement.ts",
+    "remotion-markup/remotion-maps/techniques/maptiler/references/map-data-sources.md",
+    "remotion-render/REFERENCE.md",
+    "remotion-saas/rendering.md"
+   ],
+   "install": [
+    "SKILL.md",
+    "remotion-captions/display-captions.md",
+    "remotion-captions/import-srt-captions.md",
+    "remotion-captions/transcribe-captions.md",
+    "remotion-create/REFERENCE.md",
+    "remotion-elements/REFERENCE.md",
+    "remotion-interactivity/REFERENCE.md",
+    "remotion-markup/3d.md",
+    "remotion-markup/REFERENCE.md",
+    "remotion-markup/audio-visualization.md",
+    "remotion-markup/audio.md",
+    "remotion-markup/effects.md",
+    "remotion-markup/embedding-videos.md",
+    "remotion-markup/ffmpeg.md",
+    "remotion-markup/gifs.md",
+    "remotion-markup/google-fonts.md",
+    "remotion-markup/html-in-canvas.md",
+    "remotion-markup/light-leaks.md",
+    "remotion-markup/local-fonts.md",
+    "remotion-markup/lottie.md",
+    "remotion-markup/measuring-text.md",
+    "remotion-markup/parameters.md",
+    "remotion-markup/silence-detection.md",
+    "remotion-render/REFERENCE.md",
+    "remotion-render/opentimeline.md",
+    "remotion-render/transparent-videos.md",
+    "remotion-saas/rendering.md",
+    "remotion-studio/REFERENCE.md",
+    "remotion-upgrade/REFERENCE.md"
+   ]
+  }
+ },
+ {
+  "repo": "iamaanahmad/agents-video-editing-skills",
+  "skill": "video-editing-router",
+  "path": "<clones>/iamaanahmad_agents-video-editing-skills/skills/video-editing-router",
+  "commit": "46b6dc3e4f8a5e2104d18ac13190d0d8a2fea932",
+  "name": "video-editing-router",
+  "fm_ok": true,
+  "nfiles": 1,
+  "scripts": [],
+  "skill_lines": 51,
+  "hits": {
+   "install": [
+    "SKILL.md"
+   ]
+  }
+ },
+ {
+  "repo": "iamaanahmad/agents-video-editing-skills",
+  "skill": "ffmpeg-essentials",
+  "path": "<clones>/iamaanahmad_agents-video-editing-skills/skills/ffmpeg-essentials",
+  "commit": "46b6dc3e4f8a5e2104d18ac13190d0d8a2fea932",
+  "name": "ffmpeg-essentials",
+  "fm_ok": true,
+  "nfiles": 1,
+  "scripts": [],
+  "skill_lines": 135,
+  "hits": {}
+ },
+ {
+  "repo": "iamaanahmad/agents-video-editing-skills",
+  "skill": "captions-subtitles",
+  "path": "<clones>/iamaanahmad_agents-video-editing-skills/skills/captions-subtitles",
+  "commit": "46b6dc3e4f8a5e2104d18ac13190d0d8a2fea932",
+  "name": "captions-subtitles",
+  "fm_ok": true,
+  "nfiles": 1,
+  "scripts": [],
+  "skill_lines": 104,
+  "hits": {
+   "install": [
+    "SKILL.md"
+   ]
+  }
+ },
+ {
+  "repo": "iamaanahmad/agents-video-editing-skills",
+  "skill": "vertical-shorts",
+  "path": "<clones>/iamaanahmad_agents-video-editing-skills/skills/vertical-shorts",
+  "commit": "46b6dc3e4f8a5e2104d18ac13190d0d8a2fea932",
+  "name": "vertical-shorts",
+  "fm_ok": true,
+  "nfiles": 1,
+  "scripts": [],
+  "skill_lines": 75,
+  "hits": {}
+ },
+ {
+  "repo": "iamaanahmad/agents-video-editing-skills",
+  "skill": "audio-mixing",
+  "path": "<clones>/iamaanahmad_agents-video-editing-skills/skills/audio-mixing",
+  "commit": "46b6dc3e4f8a5e2104d18ac13190d0d8a2fea932",
+  "name": "audio-mixing",
+  "fm_ok": true,
+  "nfiles": 1,
+  "scripts": [],
+  "skill_lines": 86,
+  "hits": {}
+ },
+ {
+  "repo": "iamaanahmad/agents-video-editing-skills",
+  "skill": "motion-design-craft",
+  "path": "<clones>/iamaanahmad_agents-video-editing-skills/skills/motion-design-craft",
+  "commit": "46b6dc3e4f8a5e2104d18ac13190d0d8a2fea932",
+  "name": "motion-design-craft",
+  "fm_ok": true,
+  "nfiles": 1,
+  "scripts": [],
+  "skill_lines": 81,
+  "hits": {}
+ },
+ {
+  "repo": "iamaanahmad/agents-video-editing-skills",
+  "skill": "platform-export",
+  "path": "<clones>/iamaanahmad_agents-video-editing-skills/skills/platform-export",
+  "commit": "46b6dc3e4f8a5e2104d18ac13190d0d8a2fea932",
+  "name": "platform-export",
+  "fm_ok": true,
+  "nfiles": 2,
+  "scripts": [
+   "scripts/export_platforms.py"
+  ],
+  "skill_lines": 73,
+  "hits": {
+   "exec": [
+    "scripts/export_platforms.py"
+   ],
+   "autopublish": [
+    "SKILL.md"
+   ]
+  }
+ },
+ {
+  "repo": "iamaanahmad/agents-video-editing-skills",
+  "skill": "video-qa",
+  "path": "<clones>/iamaanahmad_agents-video-editing-skills/skills/video-qa",
+  "commit": "46b6dc3e4f8a5e2104d18ac13190d0d8a2fea932",
+  "name": "video-qa",
+  "fm_ok": true,
+  "nfiles": 2,
+  "scripts": [
+   "scripts/probe.py"
+  ],
+  "skill_lines": 73,
+  "hits": {
+   "exec": [
+    "scripts/probe.py"
+   ]
+  }
+ },
+ {
+  "repo": "iamaanahmad/agents-video-editing-skills",
+  "skill": "video-planning",
+  "path": "<clones>/iamaanahmad_agents-video-editing-skills/skills/video-planning",
+  "commit": "46b6dc3e4f8a5e2104d18ac13190d0d8a2fea932",
+  "name": "video-planning",
+  "fm_ok": true,
+  "nfiles": 1,
+  "scripts": [],
+  "skill_lines": 58,
+  "hits": {}
+ },
+ {
+  "repo": "Gang-of-Beads/video-understanding-skill",
+  "skill": "video-understanding-skill",
+  "path": "<clones>/Gang-of-Beads_video-understanding-skill",
+  "commit": "5430cfbb6d072361de21b335e9dc19c6bf010b04",
+  "name": "video-understanding",
+  "fm_ok": true,
+  "nfiles": 7,
+  "scripts": [
+   "scripts/video_evidence.py"
+  ],
+  "skill_lines": 132,
+  "hits": {
+   "credentials": [
+    ".gitignore",
+    "README.md"
+   ],
+   "exec": [
+    "scripts/video_evidence.py"
+   ],
+   "install": [
+    "README.md"
+   ]
+  }
+ },
+ {
+  "repo": "K-Dense-AI/claude-scientific-writer",
+  "skill": "literature-review",
+  "path": "<clones>/K-Dense-AI_claude-scientific-writer/skills/literature-review",
+  "commit": "9820740d252800ecf0b8fc066ffb5bf9659f4a51",
+  "name": "literature-review",
+  "fm_ok": true,
+  "nfiles": 12,
+  "scripts": [
+   "scripts/generate_schematic.py",
+   "scripts/verify_citations.py",
+   "scripts/search_databases.py",
+   "scripts/generate_schematic_ai.py",
+   "scripts/generate_pdf.py"
+  ],
+  "skill_lines": 280,
+  "hits": {
+   "network": [
+    "SKILL.md",
+    "scripts/generate_schematic_ai.py",
+    "scripts/verify_citations.py"
+   ],
+   "credentials": [
+    "SKILL.md",
+    "scripts/generate_schematic.py",
+    "scripts/generate_schematic_ai.py"
+   ],
+   "exec": [
+    "SKILL.md",
+    "scripts/generate_pdf.py",
+    "scripts/generate_schematic.py"
+   ],
+   "obfuscation": [
+    "scripts/generate_schematic_ai.py"
+   ],
+   "install": [
+    "SKILL.md",
+    "scripts/generate_pdf.py",
+    "scripts/generate_schematic_ai.py"
+   ]
+  }
+ },
+ {
+  "repo": "K-Dense-AI/claude-scientific-writer",
+  "skill": "citation-management",
+  "path": "<clones>/K-Dense-AI_claude-scientific-writer/skills/citation-management",
+  "commit": "9820740d252800ecf0b8fc066ffb5bf9659f4a51",
+  "name": "citation-management",
+  "fm_ok": true,
+  "nfiles": 21,
+  "scripts": [
+   "scripts/format_bibtex.py",
+   "scripts/search_google_scholar.py",
+   "scripts/doi_to_bibtex.py",
+   "scripts/extract_metadata.py",
+   "scripts/search_openalex.py",
+   "scripts/_common.py",
+   "scripts/validate_citations.py",
+   "scripts/search_pubmed.py"
+  ],
+  "skill_lines": 346,
+  "hits": {
+   "network": [
+    "scripts/extract_metadata.py",
+    "scripts/validate_citations.py"
+   ],
+   "credentials": [
+    "SKILL.md",
+    "references/metadata_extraction.md",
+    "references/pubmed_search.md",
+    "scripts/extract_metadata.py",
+    "scripts/search_pubmed.py"
+   ],
+   "exec": [
+    "SKILL.md",
+    "references/core_workflow.md"
+   ],
+   "install": [
+    "SKILL.md",
+    "scripts/search_google_scholar.py"
+   ]
+  }
+ },
+ {
+  "repo": "K-Dense-AI/claude-scientific-writer",
+  "skill": "research-lookup",
+  "path": "<clones>/K-Dense-AI_claude-scientific-writer/skills/research-lookup",
+  "commit": "9820740d252800ecf0b8fc066ffb5bf9659f4a51",
+  "name": "research-lookup",
+  "fm_ok": true,
+  "nfiles": 4,
+  "scripts": [
+   "scripts/research_lookup.py",
+   "scripts/manuscript_packet.py"
+  ],
+  "skill_lines": 355,
+  "hits": {
+   "network": [
+    "scripts/manuscript_packet.py",
+    "scripts/research_lookup.py"
+   ],
+   "credentials": [
+    "README.md",
+    "SKILL.md",
+    "scripts/research_lookup.py"
+   ],
+   "exec": [
+    "scripts/research_lookup.py"
+   ]
+  }
+ },
+ {
+  "repo": "K-Dense-AI/claude-scientific-writer",
+  "skill": "scientific-writing",
+  "path": "<clones>/K-Dense-AI_claude-scientific-writer/skills/scientific-writing",
+  "commit": "9820740d252800ecf0b8fc066ffb5bf9659f4a51",
+  "name": "scientific-writing",
+  "fm_ok": true,
+  "nfiles": 31,
+  "scripts": [
+   "scripts/check_consistency.py",
+   "scripts/lint_manuscript.py",
+   "scripts/check_references.py",
+   "scripts/validate_manifest.py",
+   "scripts/audit_claims.py",
+   "scripts/_common.py",
+   "scripts/validate_authorship.py",
+   "scripts/scaffold_manuscript.py",
+   "scripts/select_reporting_guidelines.py"
+  ],
+  "skill_lines": 373,
+  "hits": {
+   "credentials": [
+    "references/authorship_ai_confidentiality.md",
+    "references/cli_reference.md"
+   ]
+  }
+ },
+ {
+  "repo": "K-Dense-AI/claude-scientific-writer",
+  "skill": "scholar-evaluation",
+  "path": "<clones>/K-Dense-AI_claude-scientific-writer/skills/scholar-evaluation",
+  "commit": "9820740d252800ecf0b8fc066ffb5bf9659f4a51",
+  "name": "scholar-evaluation",
+  "fm_ok": true,
+  "nfiles": 19,
+  "scripts": [
+   "scripts/calculate_scores.py",
+   "scripts/summarize_agreement.py",
+   "scripts/validate_rubric.py",
+   "scripts/check_traceability.py",
+   "scripts/weight_sensitivity.py",
+   "scripts/generate_report_scaffold.py",
+   "scripts/_common.py",
+   "scripts/check_process.py"
+  ],
+  "skill_lines": 313,
+  "hits": {
+   "exec": [
+    "SKILL.md"
+   ],
+   "injection": [
+    "references/security_validation.md"
+   ]
+  }
+ },
+ {
+  "repo": "K-Dense-AI/scientific-agent-skills",
+  "skill": "scientific-critical-thinking",
+  "path": "<clones>/K-Dense-AI_scientific-agent-skills/skills/scientific-critical-thinking",
+  "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+  "name": "scientific-critical-thinking",
+  "fm_ok": true,
+  "nfiles": 9,
+  "scripts": [],
+  "skill_lines": 235,
+  "hits": {
+   "credentials": [
+    "SKILL.md"
+   ]
+  }
+ },
+ {
+  "repo": "K-Dense-AI/scientific-agent-skills",
+  "skill": "scientific-visualization",
+  "path": "<clones>/K-Dense-AI_scientific-agent-skills/skills/scientific-visualization",
+  "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+  "name": "scientific-visualization",
+  "fm_ok": true,
+  "nfiles": 18,
+  "scripts": [
+   "assets/color_palettes.py",
+   "scripts/style_preview.py",
+   "scripts/palette_audit.py",
+   "scripts/figure_export.py",
+   "scripts/export_plan.py",
+   "scripts/style_presets.py",
+   "scripts/image_metadata.py",
+   "scripts/_common.py"
+  ],
+  "skill_lines": 307,
+  "hits": {
+   "destructive": [
+    "scripts/_common.py",
+    "scripts/figure_export.py"
+   ]
+  }
+ },
+ {
+  "repo": "K-Dense-AI/scientific-agent-skills",
+  "skill": "statistical-analysis",
+  "path": "<clones>/K-Dense-AI_scientific-agent-skills/skills/statistical-analysis",
+  "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+  "name": "statistical-analysis",
+  "fm_ok": true,
+  "nfiles": 7,
+  "scripts": [
+   "scripts/assumption_checks.py"
+  ],
+  "skill_lines": 453,
+  "hits": {
+   "install": [
+    "SKILL.md"
+   ]
+  }
+ },
+ {
+  "repo": "K-Dense-AI/scientific-agent-skills",
+  "skill": "peer-review",
+  "path": "<clones>/K-Dense-AI_scientific-agent-skills/skills/peer-review",
+  "commit": "06ce43d059369d7e1d7c3dad9f9df57c120f9368",
+  "name": "peer-review",
+  "fm_ok": true,
+  "nfiles": 24,
+  "scripts": [
+   "scripts/generate_review_scaffold.py",
+   "scripts/audit_citations.py",
+   "scripts/validate_review_intake.py",
+   "scripts/lint_review.py",
+   "scripts/validate_claim_evidence.py",
+   "scripts/_common.py",
+   "scripts/select_reporting_guidelines.py",
+   "scripts/audit_statistics_reproducibility.py"
+  ],
+  "skill_lines": 317,
+  "hits": {
+   "credentials": [
+    "SKILL.md",
+    "references/security_validation.md"
+   ],
+   "exec": [
+    "references/ethical_review_practice.md",
+    "references/security_validation.md",
+    "references/tool_reference.md"
+   ],
+   "destructive": [
+    "scripts/_common.py"
+   ],
+   "injection": [
+    "references/security_validation.md"
+   ]
+  }
+ },
+ {
+  "repo": "vercel-labs/skills",
+  "skill": "find-skills",
+  "path": "<clones>/vercel-labs_skills/skills/find-skills",
+  "commit": "fc1cc73bceaeba2ffa1d1d8f8a0096663f504c6b",
+  "name": "find-skills",
+  "fm_ok": true,
+  "nfiles": 1,
+  "scripts": [],
+  "skill_lines": 141,
+  "hits": {
+   "install": [
+    "SKILL.md"
+   ]
+  }
+ },
+ {
+  "repo": "nimrodfisher/data-analytics-skills",
+  "skill": "funnel-analysis",
+  "path": "<clones>/nimrodfisher_data-analytics-skills/03-data-analysis-investigation/funnel-analysis",
+  "commit": "9449d363e1ae43cf1706c73bebc16774e339c427",
+  "name": "funnel-analysis",
+  "fm_ok": true,
+  "nfiles": 4,
+  "scripts": [
+   "scripts/funnel_analyzer.py"
+  ],
+  "skill_lines": 33,
+  "hits": {}
+ },
+ {
+  "repo": "nimrodfisher/data-analytics-skills",
+  "skill": "cohort-analysis",
+  "path": "<clones>/nimrodfisher_data-analytics-skills/03-data-analysis-investigation/cohort-analysis",
+  "commit": "9449d363e1ae43cf1706c73bebc16774e339c427",
+  "name": "cohort-analysis",
+  "fm_ok": true,
+  "nfiles": 9,
+  "scripts": [
+   "scripts/cohort_visualizer.py",
+   "scripts/cohort_builder.py",
+   "scripts/retention_matrix.py"
+  ],
+  "skill_lines": 32,
+  "hits": {
+   "install": [
+    "scripts/cohort_visualizer.py"
+   ]
+  }
+ },
+ {
+  "repo": "nimrodfisher/data-analytics-skills",
+  "skill": "segmentation-analysis",
+  "path": "<clones>/nimrodfisher_data-analytics-skills/03-data-analysis-investigation/segmentation-analysis",
+  "commit": "9449d363e1ae43cf1706c73bebc16774e339c427",
+  "name": "segmentation-analysis",
+  "fm_ok": true,
+  "nfiles": 4,
+  "scripts": [
+   "scripts/segmentation_runner.py"
+  ],
+  "skill_lines": 32,
+  "hits": {}
+ },
+ {
+  "repo": "nimrodfisher/data-analytics-skills",
+  "skill": "time-series-analysis",
+  "path": "<clones>/nimrodfisher_data-analytics-skills/03-data-analysis-investigation/time-series-analysis",
+  "commit": "9449d363e1ae43cf1706c73bebc16774e339c427",
+  "name": "time-series-analysis",
+  "fm_ok": true,
+  "nfiles": 4,
+  "scripts": [
+   "scripts/ts_analyzer.py"
+  ],
+  "skill_lines": 33,
+  "hits": {}
+ },
+ {
+  "repo": "nimrodfisher/data-analytics-skills",
+  "skill": "ab-test-analysis",
+  "path": "<clones>/nimrodfisher_data-analytics-skills/03-data-analysis-investigation/ab-test-analysis",
+  "commit": "9449d363e1ae43cf1706c73bebc16774e339c427",
+  "name": "ab-test-analysis",
+  "fm_ok": true,
+  "nfiles": 4,
+  "scripts": [
+   "scripts/ab_test_analyzer.py"
+  ],
+  "skill_lines": 34,
+  "hits": {}
+ },
+ {
+  "repo": "nimrodfisher/data-analytics-skills",
+  "skill": "business-metrics-calculator",
+  "path": "<clones>/nimrodfisher_data-analytics-skills/03-data-analysis-investigation/business-metrics-calculator",
+  "commit": "9449d363e1ae43cf1706c73bebc16774e339c427",
+  "name": "business-metrics-calculator",
+  "fm_ok": true,
+  "nfiles": 4,
+  "scripts": [
+   "scripts/saas_metrics.py"
+  ],
+  "skill_lines": 33,
+  "hits": {}
+ },
+ {
+  "repo": "nimrodfisher/data-analytics-skills",
+  "skill": "dashboard-specification",
+  "path": "<clones>/nimrodfisher_data-analytics-skills/04-data-storytelling-visualization/dashboard-specification",
+  "commit": "9449d363e1ae43cf1706c73bebc16774e339c427",
+  "name": "dashboard-specification",
+  "fm_ok": true,
+  "nfiles": 4,
+  "scripts": [],
+  "skill_lines": 33,
+  "hits": {}
+ },
+ {
+  "repo": "nimrodfisher/data-analytics-skills",
+  "skill": "executive-summary-generator",
+  "path": "<clones>/nimrodfisher_data-analytics-skills/04-data-storytelling-visualization/executive-summary-generator",
+  "commit": "9449d363e1ae43cf1706c73bebc16774e339c427",
+  "name": "executive-summary-generator",
+  "fm_ok": true,
+  "nfiles": 4,
+  "scripts": [],
+  "skill_lines": 33,
+  "hits": {}
+ },
+ {
+  "repo": "nimrodfisher/data-analytics-skills",
+  "skill": "data-quality-audit",
+  "path": "<clones>/nimrodfisher_data-analytics-skills/01-data-quality-validation/data-quality-audit",
+  "commit": "9449d363e1ae43cf1706c73bebc16774e339c427",
+  "name": "data-quality-audit",
+  "fm_ok": true,
+  "nfiles": 10,
+  "scripts": [
+   "scripts/freshness_check.py",
+   "scripts/null_counter.py",
+   "scripts/referential_integrity.py",
+   "scripts/value_range_validator.py",
+   "scripts/duplicate_finder.py"
+  ],
+  "skill_lines": 31,
+  "hits": {}
+ },
+ {
+  "repo": "nimrodfisher/data-analytics-skills",
+  "skill": "analysis-qa-checklist",
+  "path": "<clones>/nimrodfisher_data-analytics-skills/05-stakeholder-communication/analysis-qa-checklist",
+  "commit": "9449d363e1ae43cf1706c73bebc16774e339c427",
+  "name": "analysis-qa-checklist",
+  "fm_ok": true,
+  "nfiles": 5,
+  "scripts": [
+   "scripts/qa_runner.py"
+  ],
+  "skill_lines": 29,
+  "hits": {}
+ },
+ {
+  "repo": "nimrodfisher/data-analytics-skills",
+  "skill": "insight-synthesis",
+  "path": "<clones>/nimrodfisher_data-analytics-skills/04-data-storytelling-visualization/insight-synthesis",
+  "commit": "9449d363e1ae43cf1706c73bebc16774e339c427",
+  "name": "insight-synthesis",
+  "fm_ok": true,
+  "nfiles": 4,
+  "scripts": [],
+  "skill_lines": 33,
+  "hits": {}
+ },
+ {
+  "repo": "nimrodfisher/data-analytics-skills",
+  "skill": "visualization-builder",
+  "path": "<clones>/nimrodfisher_data-analytics-skills/04-data-storytelling-visualization/visualization-builder",
+  "commit": "9449d363e1ae43cf1706c73bebc16774e339c427",
+  "name": "visualization-builder",
+  "fm_ok": true,
+  "nfiles": 5,
+  "scripts": [
+   "scripts/chart_builder.py"
+  ],
+  "skill_lines": 34,
+  "hits": {}
+ }
+]
