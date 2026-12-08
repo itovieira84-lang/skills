@@ -1,0 +1,13 @@
+coreyhaines31/marketingskills skills marketing-plan product-marketing marketing-psychology customer-research competitor-profiling marketing-ideas marketing-council community-marketing onboarding churn-prevention referrals marketing-loops events launch co-marketing public-relations offers pricing sales-enablement lead-magnets revops emails copywriting copy-editing content-strategy ad-creative social video analytics attribution conversion-tracking ab-testing
+social-media-skills/skills skills brand-profile voice-builder audience-research social-strategy content-calendar content-pillars hook-writer caption-writer short-form-video-script reels-script carousel-writer story-writer storytelling-and-narrative educational-content-and-how-to linkedin-post-writer linkedin-growth instagram-seo instagram-growth social-proof-and-testimonials community-management analytics-and-reporting profile-optimization content-recycling behind-the-scenes-and-founder podcast-and-audiograms
+social-media-skills/instagram-reel-to-script . instagram-reel-to-script
+social-media-skills/video-to-shorts-skill skills video-to-shorts-skill
+zstvns/design-skills skills creative-direction design-principles brand brand-strategy art-direction design-system motion-design product-film collateral-design
+anthropics/skills skills skill-creator canvas-design doc-coauthoring internal-comms pdf docx pptx xlsx
+remotion-dev/skills skills remotion-best-practices
+iamaanahmad/agents-video-editing-skills skills video-editing-router ffmpeg-essentials captions-subtitles vertical-shorts audio-mixing motion-design-craft platform-export video-qa video-planning
+Gang-of-Beads/video-understanding-skill . video-understanding-skill
+K-Dense-AI/claude-scientific-writer skills literature-review citation-management research-lookup scientific-writing scholar-evaluation
+K-Dense-AI/scientific-agent-skills skills scientific-critical-thinking scientific-visualization statistical-analysis peer-review
+vercel-labs/skills skills find-skills
+nimrodfisher/data-analytics-skills skills funnel-analysis cohort-analysis segmentation-analysis time-series-analysis ab-test-analysis business-metrics-calculator dashboard-specification executive-summary-generator data-quality-audit analysis-qa-checklist insight-synthesis visualization-builder
